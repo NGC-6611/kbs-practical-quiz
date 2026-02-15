@@ -21,7 +21,7 @@ The system operates as a **Production System** using **Forward Chaining** logic.
 - **Functional Decoupling:** Rules are represented as a collection of `lambda` functions. This decouples the logical predicates from the engine's execution logic, allowing for highly extensible and complex boolean evaluations without modifying the core `KnowledgeBase` class.
 - **Algorithm Complexity:** The engine implements a while-loop of convergence with a complexity of $O(n \cdot m)$ per pass (where $n$ is the number of rules and $m$ is the complexity of the condition check). A circuit-breaker flag (`new_inferences`) ensures the engine terminates immediately upon reaching a stable state.
 
-# Sources : Simplilearn and Google Gemini
+#### Sources : Simplilearn and Google Gemini
 ---
 
 ## 3. How to Run
